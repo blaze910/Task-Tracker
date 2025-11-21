@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #e0eafc, #cfdef3);
+  color: #333;
+  transition: backgrounf 0.3s ease;
+}
+
+
+.container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  transition: background 0.3s ease;
+}
+
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #0070f3;
+  margin-bottom: 1.5rem;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+input, textarea {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: #0070f3;
+  outline: none;
+}
+
+button {
+  padding: 0.75rem;
+  background: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #005bb5;
+}
+
+.task.completed {
+  text-decoration: line-through;
+  color: #888;
+  opacity: 0.7;
+}
+
+.task-actions button {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.task-actions button:hover {
+  background: #ddd;
+}
+
+@media (max-width: 600px) {
+  form {
+    gap: 1rem;
+  }
+
+  input, textarea, button {
+    font-size: 1rem;
+    width: 100%;
+  }
+
+  .task-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .task-actions button {
+    width: 100%;
+  }
+}
+
+button {
+  transition: background 0.3s ease;
+}
+
+input, textarea {
+  transition: border-color 0.3s ease;
+}
+
+input:focus, textarea:focus {
+  border-color: #0070f3;
+}
